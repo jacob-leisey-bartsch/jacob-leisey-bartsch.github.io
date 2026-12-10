@@ -36,7 +36,7 @@ I absolutely love exploring and experiencing different cities and countries! Her
 	async function getData(){
 	   res = await fetch('https://api.chess.com/pub/player/j_snake/stats');
 	   data = await res.json();
-	   document.getElementById('text').innerHTML = data.chess_bullet.last.rating;
+	   return data.chess_bullet.last.rating;
 	}
-	getData();
+	document.getElementById('text').innerHTML = getData();
 </script>
