@@ -9,13 +9,3 @@ Welcome to my professional page! This page contains high-level details of my pas
 * [Professional Work](https://jacob-leisey-bartsch.github.io/pages/professional-work)
 * [Personal Projects](https://jacob-leisey-bartsch.github.io/pages/personal-projects)
 * [Down Time](https://jacob-leisey-bartsch.github.io/pages/down-time)
-
-
-<script>
-	async function getData(){
-	   res = await fetch('https://api.chess.com/pub/player/j_snake/stats');
-	   data = await res.json();
-	   console.log(data.chess_bullet.last.rating);
-	}
-	getData();
-</script>

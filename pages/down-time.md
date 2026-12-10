@@ -17,7 +17,7 @@ I have been an avid volleyball player for about 20 years. In addition to playing
 
 
 ## Chess
-While I first learned to play chess when I was 4 years old, I only truly became enamored with the game during the covid-19 lockdown. Since then, I have frequently played matches online at chess.com. My preferred time control is 1-0, meaning 1 minute allotted to each player with no additional time granted after making a move.
+While I first learned to play chess when I was 4 years old, I only truly became enamored with the game during the covid-19 lockdown. Since then, I have frequently played matches online at chess.com. My preferred time control is 1-0, meaning 1 minute allotted to each player with no additional time granted after making a move. My current elo on chess.com is: <span id="current_elo"></span>
 
 ## Traveling
 I absolutely love exploring and experiencing different cities and countries! Here are some favorite sites from my more recent excursions:
@@ -31,3 +31,12 @@ I absolutely love exploring and experiencing different cities and countries! Her
 ![Vienna](/travel/rathaus.JPG)
 *Vienna: Rathausplatz Christmas Market*
  
+
+ <script>
+	async function getData(){
+	   res = await fetch('https://api.chess.com/pub/player/j_snake/stats');
+	   data = await res.json();
+	   document.getElementById('text').innerHTML = data.chess_bullet.last.rating;
+	}
+	getData();
+</script>
