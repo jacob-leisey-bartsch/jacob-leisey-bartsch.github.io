@@ -1,6 +1,6 @@
 Welcome to my professional page! This page contains high-level details of my past professional work, code snippets of my personal projects, and some info about me and how I like to spend my down time. You can also find my LinkedIn profile [here](https://www.linkedin.com/in/jacob-leisey-bartsch/) and my Github repositories, including the one powering this site, [here](https://github.com/jacob-leisey-bartsch). 
 
-![](/headshot.png =250x)
+<img src="/headshot.png" width="200" height="200" />
 
 # Navigation
 * [Home](https://jacob-leisey-bartsch.github.io)
