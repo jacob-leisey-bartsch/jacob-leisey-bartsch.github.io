@@ -38,5 +38,5 @@ I absolutely love exploring and experiencing different cities and countries! Her
 	   data = await res.json();
 	   return data.chess_bullet.last.rating;
 	}
-	document.getElementById('text').innerHTML = getData();
+	document.getElementById('current_elo').innerHTML = getData();
 </script>
