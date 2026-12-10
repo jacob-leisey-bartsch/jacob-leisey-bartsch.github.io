@@ -15,7 +15,7 @@ Welcome to my professional page! This page contains high-level details of my pas
 	async function getData(){
 	   res = await fetch('https://api.chess.com/pub/player/j_snake/stats');
 	   data = await res.json();
-	   console.log(data.chess_bullet);
+	   console.log(data.chess_bullet.last.rating);
 	}
 	getData();
 </script>
