@@ -18,7 +18,8 @@
   color: #f5fcff;
   background-color: #303136;
   border-radius: 15px;
-  padding: 20px;;
+  padding-top: 20px;
+  padding-bottom: 20px;
   margin-top: 10px;
   margin-bottom: 10px;
 }
