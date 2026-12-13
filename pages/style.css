@@ -24,8 +24,8 @@
 }
 
 @media screen and (max-width: 425px) {
-  .chess-stats-box {
-    width: 100%;
+  .chess-stats {
+    flex-direction: column; /* For Flexbox */
+    /* grid-template-columns: 1fr; */ /* For CSS Grid */
   }
-  
 }
