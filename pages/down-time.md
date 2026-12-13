@@ -12,15 +12,17 @@
 ## Chess
 While I first learned to play chess when I was 4 years old, I only truly became enamored with the game during the covid-19 lockdown. Since then, I have frequently played matches online at chess.com. My preferred time controls are 1-0 (1 minute allotted to each player with no additional time granted after making a move) and 3-0 (3 minute allotted to each player with no additional time granted after making a move).
 
-<div class="jlb-dark-section chess-stats">
+<div class="jlb-dark-section">
 	<h2>Stats</h2>
-	<div class="chess-stats-box">
-			<h3>Current 1-0 Elo:</h3>
-			<span id="current_elo_1"></span>
-	</div>
-	<div class="chess-stats-box">
-		<h3>Current 3-0 Elo:</h3>
-		<span id="current_elo_3"></span>
+	<div class="chess-stats">
+		<div class="chess-stats-box">
+				<h3>Current 1-0 Elo:</h3>
+				<span id="current_elo_1"></span>
+		</div>
+		<div class="chess-stats-box">
+			<h3>Current 3-0 Elo:</h3>
+			<span id="current_elo_3"></span>
+		</div>
 	</div>
 </div>
 
