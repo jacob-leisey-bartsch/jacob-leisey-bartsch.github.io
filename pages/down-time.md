@@ -19,7 +19,7 @@ While I first learned to play chess when I was 4 years old, I only truly became 
 			<h3>Current 1-0 Elo:</h3>
 			<span id="current_elo_1"></span>
 		</li>
-		<li>
+		<li class="col-2 col-sm-1 col-md-2">
 			<h3>Current 3-0 Elo:</h3>
 			<span id="current_elo_3"></span>
 		</li>
