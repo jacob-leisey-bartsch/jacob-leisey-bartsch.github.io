@@ -22,3 +22,13 @@
 .chess-stats-box {
   flex: 1; /* Makes both elements equal width (50% each) */
 }
+
+@media screen and (max-width: 425px) {
+    
+  .chess-stats {
+  }
+
+  .chess-stats-box {
+  }
+  
+}
