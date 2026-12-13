@@ -13,3 +13,12 @@
   color: #f5fcff;
   background-color: #303136;
 }
+
+.chess-stats {
+  display: flex;
+  gap: 16px; /* Adds space between the two elements */
+}
+
+.chess-stats-box {
+  flex: 1; /* Makes both elements equal width (50% each) */
+}

@@ -12,18 +12,16 @@
 ## Chess
 While I first learned to play chess when I was 4 years old, I only truly became enamored with the game during the covid-19 lockdown. Since then, I have frequently played matches online at chess.com. My preferred time controls are 1-0 (1 minute allotted to each player with no additional time granted after making a move) and 3-0 (3 minute allotted to each player with no additional time granted after making a move).
 
-<div class="jlb-dark-section">
-	<h2 id="dockerization">Stats</h2>
-	<ul>
-		<li class="col-2 col-sm-1 col-md-2">
+<div class="jlb-dark-section chess-stats">
+	<h2>Stats</h2>
+	<div class="chess-stats-box">
 			<h3>Current 1-0 Elo:</h3>
 			<span id="current_elo_1"></span>
-		</li>
-		<li class="col-2 col-sm-1 col-md-2">
-			<h3>Current 3-0 Elo:</h3>
-			<span id="current_elo_3"></span>
-		</li>
-	</ul>
+	</div>
+	<div class="chess-stats-box">
+		<h3>Current 3-0 Elo:</h3>
+		<span id="current_elo_3"></span>
+	</div>
 </div>
 
 ## Volleyball
