@@ -17,6 +17,7 @@
 .chess-stats {
   display: flex;
   gap: 16px; /* Adds space between the two elements */
+  flex-direction: row;
 }
 
 .chess-stats-box {
