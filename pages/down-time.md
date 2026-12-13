@@ -15,11 +15,11 @@ While I first learned to play chess when I was 4 years old, I only truly became 
 <div class="chess-stats" style="text-align: center">
 	<div class="chess-stats-box jlb-dark-floater">
 		<h3>Current 1-0 Elo</h3>
-		<h4 id="current_elo_1"></h4>
+		<h4 id="current_elo_1" style="margin-bottom: 0px;"></h4>
 	</div>
 	<div class="chess-stats-box jlb-dark-floater">
 		<h3>Current 3-0 Elo</h3>
-		<h4 id="current_elo_3"></h4>
+		<h4 id="current_elo_3" style="margin-bottom: 0px;"></h4>
 	</div>
 </div>
 
